@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 07 · Perímetro, área y volumen</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 07 (P20270106_S07) · Sofía · Miércoles 17 de febrero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 07 · Perímetro, área y volumen" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Patrones, tablas y ecuaciones" data-escala="1.9" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"¿Qué número sigue? 6, 12, 18, 24, …","o":["28","30","32","36"],"c":1},{"p":"¿Qué número sigue? 40, 35, 30, …","o":["20","24","25","35"],"c":2},{"p":"1 caja trae 9 lápices. ¿Cuántos traen 4 cajas?","o":["13","27","36","45"],"c":2},{"p":"3 jugos cuestan $2 400. ¿Cuánto cuesta uno?","o":["$800","$700","$7 200","$600"],"c":0},{"p":"x + 6 = 14. Entonces x =","o":["20","8","7","6"],"c":1},{"p":"x − 5 = 10. Entonces x =","o":["5","10","15","50"],"c":2},{"p":"7 · x = 28. Entonces x =","o":["4","3","21","35"],"c":0},{"p":"34 + 26 + 34 + 26 =","o":["60","110","120","130"],"c":2}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · sumas de lados y tablas" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["5 + 3 + 5 + 3","16"],["4 · 6","24"],["7 · 4","28"],["10 + 10 + 4 + 4","28"],["8 · 5","40"],["30 : 2","15"],["2 · 3 · 4","24"],["9 · 3","27"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Perímetro: la medida del borde" data-escala="2.3" data-tiempo="5 min">
+<div data-w="rect" data-modo="perimetro" data-a="8" data-b="5"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · perímetro" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">a)&nbsp;Un póster rectangular mide <strong>9 cm</strong> por <strong>6 cm</strong>. ¿Cuál es su perímetro?<br>b)&nbsp;Un cuadrado tiene lados de <strong>7 cm</strong>. ¿Cuál es su perímetro?</div>
+<p class="fragment">a)&nbsp;9 + 6 + 9 + 6 = <strong>30 cm</strong></p>
+<p class="fragment">b)&nbsp;4 · 7 = <strong>28 cm</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Área: lo que cubre el interior" data-escala="2.3" data-tiempo="5 min">
+<div data-w="rect" data-modo="area" data-a="6" data-b="4"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · área" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">a)&nbsp;Un escenario mide <strong>8 m</strong> por <strong>6 m</strong>. ¿Cuál es su área?<br>b)&nbsp;¿Y el área de un cuadrado de <strong>5 m</strong> de lado?</div>
+<p class="fragment">a)&nbsp;8 · 6 = <strong>48 m²</strong></p>
+<p class="fragment">b)&nbsp;5 · 5 = <strong>25 m²</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Detective · ¿Dónde está el error?" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="42,58"><div class="bloque" data-titulo="Así lo resolvió alguien"><p>Un rectángulo mide 7 cm por 3 cm.</p><p style="font-size:1.2em;text-align:center">Área = 7 + 3 + 7 + 3<br>= 20 cm²</p></div><div><p>¿Qué calculó en realidad?</p>
+<p class="fragment">Sumó los lados: eso es el <strong>perímetro</strong>, y se mide en cm.</p>
+<p class="fragment">El área se multiplica: 7 · 3 = <strong>21 cm²</strong></p>
+<p class="fragment">Borde → perímetro. Interior → área.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="El triángulo es la mitad del rectángulo" data-escala="2.3" data-tiempo="5 min">
+<div data-w="rect" data-modo="triangulo" data-a="8" data-b="5"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · área de triángulos" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Un banderín triangular tiene base de <strong>10 cm</strong> y altura de <strong>6 cm</strong>. ¿Cuál es su área?</div>
+<p class="fragment">Rectángulo: 10 · 6 = 60 cm²</p>
+<p class="fragment">Triángulo: 60 : 2 = <strong>30 cm²</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Volumen: cuántos cubos caben" data-escala="2.3" data-tiempo="5 min">
+<div data-w="volumen" data-l="4" data-a="3" data-h="3"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · volumen" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Una caja de álbumes mide <strong>5 cm</strong> de largo, <strong>4 cm</strong> de ancho y <strong>2 cm</strong> de alto. ¿Cuál es su volumen?</div>
+<p class="fragment">Una capa: 5 · 4 = 20 cubos</p>
+<p class="fragment">Dos capas: 20 · 2 = <strong>40 cm³</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · figura compuesta" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Un escenario en forma de L se separa en dos rectángulos: uno de <strong>6 m por 3 m</strong> y otro de <strong>4 m por 2 m</strong>. ¿Cuál es el área total?</div>
+<p class="fragment">Primero: 6 · 3 = 18 m²</p>
+<p class="fragment">Segundo: 4 · 2 = 8 m²</p>
+<p class="fragment">Total: 18 + 8 = <strong>26 m²</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Quieres poner luces led en el borde de un espejo de <strong>60 cm</strong> por <strong>40 cm</strong>. Las tiras miden <strong>50 cm</strong>. ¿Cuántas tiras necesitas?</div>
+<p class="fragment">El borde es perímetro: 60 + 40 + 60 + 40 = 200 cm</p>
+<p class="fragment">200 : 50 = 4</p>
+<p class="fragment">Necesitas <strong>4 tiras</strong>.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Una sala de ensayo mide 9 m por 6 m. Un espejo tapa 4 m del borde. ¿Cuántos metros de borde quedan libres?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? Sala de 9 m por 6 m; el espejo ocupa 4 m.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? El borde libre: es perímetro.</p>
+<p class="fragment"><strong>3.</strong> 9 + 6 + 9 + 6 = 30 y 30 − 4 = 26</p>
+<p class="fragment"><strong>4.</strong> Quedan <strong>26 m</strong> libres. ¿Tiene sentido? Sí: es menos que 30.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"3.º a 6.º básico","con":["perímetro de un rectángulo o cuadrado","área de un rectángulo o cuadrado","área de un triángulo","volumen de una caja"],"reglas":"usa medidas que sean números naturales de hasta 2 cifras; indica siempre la unidad; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Memorice musical" data-escala="2.3" data-tiempo="5 min">
+<div data-w="memo"><script type="application/json">[["Área<br>6 por 3","18"],["Perímetro<br>6 por 4","20"],["Cuadrado lado 4: área","16"],["Volumen<br>2 · 3 · 5","30"],["Triángulo<br>base 6, alto 8","24"],["Cuadrado lado 3: perímetro","12"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"El perímetro de un rectángulo de 12 cm por 5 cm es","o":["17 cm","34 cm","60 cm","24 cm"],"c":1,"e":"12 + 5 + 12 + 5 = 34"},{"p":"El área de un rectángulo de 9 cm por 4 cm es","o":["26 cm²","13 cm²","36 cm²","32 cm²"],"c":2,"e":"9 · 4 = 36"},{"p":"Una caja de 3 cm, 2 cm y 4 cm tiene volumen","o":["9 cm³","24 cm³","14 cm³","20 cm³"],"c":1,"e":"3 · 2 = 6 y 6 · 4 = 24"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Distinguir perímetro de área.</li><li class="fragment">Calcular áreas de rectángulos y triángulos.</li><li class="fragment">Calcular el volumen de una caja por capas.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 07. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

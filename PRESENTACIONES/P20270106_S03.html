@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 03 · División</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 03 (P20270106_S03) · Sofía · Miércoles 20 de enero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 03 · División" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Multiplicación" data-escala="1.9" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"6 · 7 =","o":["42","36","48","13"],"c":0},{"p":"9 · 4 =","o":["32","36","45","13"],"c":1},{"p":"¿Qué suma es igual a 3 · 5?","o":["3 + 5","5 + 5 + 5","3 + 3 + 3","5 + 3 + 5"],"c":1},{"p":"38 · 2 =","o":["66","76","616","40"],"c":1},{"p":"54 · 3 =","o":["152","1512","162","57"],"c":2},{"p":"21 · 14 =","o":["105","294","284","84"],"c":1},{"p":"7 bolsas con 6 stickers cada una. ¿Cuántos stickers hay?","o":["13","36","49","42"],"c":3},{"p":"350 − 125 =","o":["235","225","175","475"],"c":1}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · de la multiplicación a la división" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["4 · 5","20"],["20 : 5","4"],["3 · 7","21"],["21 : 3","7"],["6 · 5","30"],["30 : 6","5"],["8 · 2","16"],["16 : 8","2"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Dividir es repartir en partes iguales" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reparto" data-total="23" data-grupos="4"></div><p class="fragment">Lo que sobra se llama <strong>resto</strong> y siempre es menor que el divisor.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · usa las tablas" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>18 : 3</strong> y <strong>40 : 8</strong>. ¿Qué multiplicación te ayuda?</div>
+<p class="fragment">18 : 3 = <strong>6</strong>, porque 3 · 6 = 18</p>
+<p class="fragment">40 : 8 = <strong>5</strong>, porque 8 · 5 = 40</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Una familia de operaciones" data-escala="2.3" data-tiempo="5 min">
+<p>Con los números <strong>6, 7 y 42</strong> salen cuatro operaciones:</p><table class="data"><thead><tr><th>Multiplicación</th><th>División</th></tr></thead><tbody><tr><td class="dest"><span class="fragment">6 · 7 = 42</span></td><td class="dest"><span class="fragment">42 : 7 = 6</span></td></tr><tr><td class="dest"><span class="fragment">7 · 6 = 42</span></td><td class="dest"><span class="fragment">42 : 6 = 7</span></td></tr></tbody></table><p class="fragment">Si sé una, <strong>sé las cuatro</strong>.</p>
+<p class="fragment">Para dividir me pregunto: ¿qué número por 6 me da 42?</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · división con resto" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Reparte <strong>29</strong> stickers entre <strong>6</strong> amigas. ¿Cuántos recibe cada una? ¿Cuántos sobran?</div>
+<p class="fragment">6 · 4 = 24 cabe. 6 · 5 = 30 se pasa.</p>
+<p class="fragment">29 − 24 = 5</p>
+<p class="fragment">Cada una recibe <strong>4</strong> y sobran <strong>5</strong>. Compruebo: 6 · 4 + 5 = 29&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="División escrita: 96 : 4" data-escala="2.3" data-tiempo="5 min">
+<div data-w="division" data-a="96" data-b="4"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · división escrita" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>75 : 3</strong> y comprueba con una multiplicación.</div>
+<p class="fragment">7 : 3 → cabe 2 veces: 7 − 6 = 1. Bajo el 5.</p>
+<p class="fragment">15 : 3 = 5. Resultado: <strong>25</strong></p>
+<p class="fragment">Compruebo: 3 · 25 = 75&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Cuando no alcanza y cuando sobra: 158 : 6" data-escala="2.3" data-tiempo="5 min">
+<div data-w="division" data-a="158" data-b="6"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · tres cifras" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>230 : 5</strong>.</div>
+<p class="fragment">2 no alcanza, así que tomo 23. Cabe 4 veces: 23 − 20 = 3. Bajo el 0.</p>
+<p class="fragment">30 : 5 = 6. Resultado: <strong>46</strong></p>
+<p class="fragment">Compruebo: 46 · 5 = 230&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Detective · ¿Dónde está el error?" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="42,58"><div class="bloque" data-titulo="Así lo resolvió alguien"><p style="font-size:1.3em;text-align:center">34 : 5 = 5<br>y sobran 9</p></div><div><p>¿Puede sobrar 9 si divido por 5?</p>
+<p class="fragment">No: con 9 todavía puedo dar <strong>uno más</strong> a cada grupo.</p>
+<p class="fragment">5 · 6 = 30 y 34 − 30 = 4</p>
+<p class="fragment">Entonces 34 : 5 = <strong>6</strong> y sobran <strong>4</strong>.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Tienes <strong>144</strong> photocards y las guardas en <strong>6</strong> álbumes, con la misma cantidad en cada uno. ¿Cuántas van en cada álbum?</div>
+<p class="fragment">Repartir en partes iguales es dividir: 144 : 6 = 24</p>
+<p class="fragment">Van <strong>24 photocards</strong> en cada álbum. Compruebo: 6 · 24 = 144&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema: ¿qué hago con el resto?" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun"><strong>38</strong> fans viajan al concierto en autos de <strong>4</strong> pasajeros. ¿Cuántos autos necesitan?</div>
+<p class="fragment">38 : 4 = 9 y sobran 2</p>
+<p class="fragment">Esas 2 personas también viajan: 9 + 1 = 10</p>
+<p class="fragment">Necesitan <strong>10 autos</strong>.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Se reparten 96 pulseras en 4 cajas iguales. De una caja se regalan 10. ¿Cuántas quedan en esa caja?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? 96 pulseras, 4 cajas iguales, se regalan 10.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? Las que quedan en esa caja.</p>
+<p class="fragment"><strong>3.</strong> 96 : 4 = 24 y 24 − 10 = 14</p>
+<p class="fragment"><strong>4.</strong> Quedan <strong>14 pulseras</strong>. ¿Tiene sentido? Sí: es menos que 24.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"3.º a 5.º básico","con":["dividir en partes iguales (división exacta)","dividir y decidir qué hacer con el resto","multiplicar y después dividir"],"reglas":"usa números naturales de hasta 3 cifras y divisor de 1 cifra; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Memorice musical" data-escala="2.3" data-tiempo="5 min">
+<div data-w="memo"><script type="application/json">[["56 : 7","8"],["45 : 9","5"],["36 : 6","6"],["27 : 3","9"],["28 : 4","7"],["80 : 8","10"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"63 : 9 =","o":["6","7","8","9"],"c":1,"e":"9 · 7 = 63"},{"p":"85 : 5 =","o":["15","16","17","13"],"c":2,"e":"5 · 17 = 85"},{"p":"Reparto 26 dulces entre 4 personas. ¿Cuántos sobran?","o":["2","6","4","0"],"c":0,"e":"4 · 6 = 24 y 26 − 24 = 2"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Dividir usando las tablas.</li><li class="fragment">Hacer una división escrita y comprobarla.</li><li class="fragment">Decidir qué hacer con el resto en un problema.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 03. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

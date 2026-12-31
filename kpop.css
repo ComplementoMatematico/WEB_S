@@ -1,0 +1,26 @@
+/* =====================================================================
+   ESTILO DE LA PÁGINA DE SOFÍA · rosa y negro (k-pop)
+   Se carga después de styles.css y plataforma.css. Solo cambia colores,
+   letras y la portada; el contenido y el funcionamiento son los de siempre.
+   ===================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Outfit:wght@400;500;600;700&display=swap');
+:root{
+  --paper:#fff0f7; --paper-2:#fff9fc; --grid-line:#2a0a1b; --ink:#1a0812; --ink-light:#3d1029; --ink-soft:#4a1a34; --red-pen:#d81b7a; --red-pen-soft:#ffc4e1; --gold:#ff7ac0;
+  --card-shadow:0 18px 34px -18px rgba(216,27,122,.45); --card-shadow-sm:0 8px 18px -10px rgba(216,27,122,.35);
+  --font-display:'Unbounded','Outfit',sans-serif; --font-body:'Outfit',system-ui,sans-serif;
+  --blue-next:#d81b7a; --line-soft:rgba(216,27,122,.18);
+}
+body{background:linear-gradient(180deg,#fff5fa,#ffe3f0);}
+.notebook-bg{background:radial-gradient(ellipse at 50% 0%,rgba(255,46,147,.12),transparent 55%);}
+h1,h2,h3{letter-spacing:-.02em;}
+.topnav{background:#0b0509!important;border-bottom:2px solid #ff2e93;}
+.site-header{background:radial-gradient(ellipse at 50% 120%,rgba(255,46,147,.6),transparent 62%),#0b0509;border-bottom:4px solid #ff2e93;}
+.site-header::before,.site-header::after{content:"";position:absolute;top:-40px;width:220px;height:150%;background:linear-gradient(rgba(255,122,192,.35),transparent 80%);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);transform-origin:50% 0;animation:kpfoco 6s ease-in-out infinite alternate;pointer-events:none;}
+.site-header::before{left:8%;} .site-header::after{right:8%;background:linear-gradient(rgba(183,155,255,.35),transparent 80%);animation-delay:-3s;}
+@keyframes kpfoco{from{transform:rotate(-18deg);}to{transform:rotate(18deg);}}
+.header-inner{position:relative;z-index:2;} .spiral{display:none;}
+.site-title{font-size:clamp(26px,4.4vw,46px)!important;line-height:1.15;text-shadow:0 0 22px rgba(255,46,147,.8);}
+.avatar-circle,.intro-photo-circle{background:radial-gradient(circle at 40% 82%,#0b0509,#c4126a)!important;border-color:#ff7ac0!important;}
+@media (prefers-reduced-motion:reduce){.site-header::before,.site-header::after{animation:none;}}
+.next-card{background:linear-gradient(135deg,#0b0509 0%,#4d0a2e 60%,#a3125c 100%)!important;} .btn-send:hover{background:#4d0a2e;}
+html{overflow-x:clip;}

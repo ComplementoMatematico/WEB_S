@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 02 · Multiplicación</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 02 (P20270106_S02) · Sofía · Miércoles 13 de enero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 02 · Multiplicación" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Adición y sustracción" data-escala="1.9" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"58 + 27 =","o":["75","85","715","83"],"c":1},{"p":"100 − 45 =","o":["55","65","45","145"],"c":0},{"p":"236 + 148 =","o":["374","384","388","484"],"c":1},{"p":"400 − 163 =","o":["337","363","237","247"],"c":2},{"p":"¿Cuál es la descomposición de 509?","o":["50 + 9","500 + 90","500 + 9","5 + 0 + 9"],"c":2},{"p":"Hay 72 asientos y 38 están ocupados. ¿Cuántos quedan libres?","o":["34","44","46","110"],"c":0},{"p":"4 + 4 + 4 =","o":["8","12","16","444"],"c":1},{"p":"5 · 6 =","o":["11","25","35","30"],"c":3}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · tablas del 2, 5 y 10" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["2 · 7","14"],["5 · 4","20"],["10 · 8","80"],["2 · 9","18"],["5 · 7","35"],["5 · 9","45"],["10 · 6","60"],["2 · 6","12"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Multiplicar es sumar filas iguales" data-escala="2.3" data-tiempo="5 min">
+<p>El grupo ensaya en 6 filas de 8 personas. ¿Cuánto es 6 · 8?</p><div data-w="matriz" data-f="6" data-c="8" data-corte="5"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · separa para multiplicar" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">No me acuerdo de <strong>7 · 6</strong>. ¿Cómo lo calculo usando la tabla del 5?</div>
+<p class="fragment">Separo 6 = 5 + 1</p>
+<p class="fragment">7 · 5 = 35 y 7 · 1 = 7</p>
+<p class="fragment">35 + 7 = <strong>42</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Tablas que se ayudan: el doble" data-escala="2.3" data-tiempo="5 min">
+<p>La tabla del <strong>4</strong> es el doble de la del 2. La del <strong>8</strong> es el doble de la del 4.</p><table class="data"><thead><tr><th>·</th><th>3</th><th>6</th><th>7</th><th>9</th></tr></thead><tbody><tr><td><b>2</b></td><td>6</td><td>12</td><td>14</td><td>18</td></tr><tr><td><b>4</b></td><td class="dest"><span class="fragment">12</span></td><td class="dest"><span class="fragment">24</span></td><td class="dest"><span class="fragment">28</span></td><td class="dest"><span class="fragment">36</span></td></tr><tr><td><b>8</b></td><td class="dest"><span class="fragment">24</span></td><td class="dest"><span class="fragment">48</span></td><td class="dest"><span class="fragment">56</span></td><td class="dest"><span class="fragment">72</span></td></tr></tbody></table><p class="fragment">Con la del 2 aprendes tres tablas de una vez.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · usa los dobles" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>4 · 8</strong> y <strong>8 · 6</strong> duplicando.</div>
+<p class="fragment">2 · 8 = 16 y su doble es 32: 4 · 8 = <strong>32</strong></p>
+<p class="fragment">4 · 6 = 24 y su doble es 48: 8 · 6 = <strong>48</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Multiplicar en columna: 36 · 4" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="x" data-a="36" data-b="4"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · por un dígito" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>47 · 3</strong> en columna. Después estima: ¿el resultado está cerca de 150?</div>
+<p class="fragment">3 · 7 = 21. Escribo 1 y llevo 2.</p>
+<p class="fragment">3 · 4 = 12, más 2 = 14. Resultado: <strong>141</strong></p>
+<p class="fragment">Estimo: 50 · 3 = 150. Está cerca, tiene sentido.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Detective · ¿Dónde está el error?" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="42,58"><div class="bloque" data-titulo="Así lo resolvió alguien"><p style="font-size:1.5em;text-align:center">36 · 4 = 124</p></div><div><p>El resultado correcto es 144. ¿Qué se le olvidó?</p>
+<p class="fragment">4 · 6 = 24: escribió el 4, pero <strong>olvidó las 2 decenas</strong> que llevaba.</p>
+<p class="fragment">4 · 3 = 12, más 2 = 14. Entonces 36 · 4 = <strong>144</strong></p>
+<p class="fragment">Otra forma: 4 · 30 = 120, 4 · 6 = 24 y 120 + 24 = 144</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Por dos dígitos: 23 · 14" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="x" data-a="23" data-b="14"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · por dos dígitos" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>32 · 13</strong> en columna.</div>
+<p class="fragment">Por las unidades: 32 · 3 = 96</p>
+<p class="fragment">Por la decena: 32 · 10 = 320</p>
+<p class="fragment">96 + 320 = <strong>416</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Cada sobre trae <strong>8</strong> photocards. Compras <strong>6</strong> sobres y ya tenías <strong>15</strong>. ¿Cuántas tienes ahora?</div>
+<p class="fragment">6 · 8 = 48 photocards nuevas</p>
+<p class="fragment">48 + 15 = 63</p>
+<p class="fragment">Respuesta: ahora tienes <strong>63 photocards</strong>.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Un teatro tiene <strong>24</strong> filas de <strong>15</strong> asientos. Ya vendieron <strong>200</strong>. ¿Cuántos quedan por vender?</div>
+<p class="fragment">24 · 15 = 360 asientos en total</p>
+<p class="fragment">360 − 200 = 160</p>
+<p class="fragment">Quedan <strong>160 asientos</strong>.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Una coreografía tiene 4 partes de 16 pasos. Ya aprendiste 20 pasos. ¿Cuántos te faltan?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? 4 partes de 16 pasos; ya sé 20.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? Los pasos que faltan.</p>
+<p class="fragment"><strong>3.</strong> 4 · 16 = 64 y 64 − 20 = 44</p>
+<p class="fragment"><strong>4.</strong> Me faltan <strong>44 pasos</strong>. ¿Tiene sentido? Sí: es menos que 64.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"3.º a 5.º básico","con":["multiplicar por un dígito","multiplicar y después sumar","multiplicar y después restar"],"reglas":"usa números naturales; un factor de hasta 2 cifras y el otro de 1 cifra; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Rompecabezas del escenario" data-escala="2.3" data-tiempo="5 min">
+<div data-w="puzzle"><script type="application/json">{"v":1,"p":[["7 · 3","21"],["6 · 6","36"],["8 · 4","32"],["9 · 5","45"],["7 · 7","49"],["8 · 9","72"],["12 · 5","60"],["20 · 4","80"],["25 · 4","100"]]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"8 · 7 =","o":["54","56","63","48"],"c":1,"e":"4 · 7 = 28 y su doble es 56"},{"p":"45 · 6 =","o":["240","270","2430","250"],"c":1,"e":"6 · 40 = 240, 6 · 5 = 30 y 240 + 30 = 270"},{"p":"Hay 5 cajas con 12 lightsticks cada una. ¿Cuántos hay?","o":["17","50","60","72"],"c":2,"e":"5 · 12 = 60"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Calcular una tabla usando otra que ya sé.</li><li class="fragment">Multiplicar en columna.</li><li class="fragment">Reconocer cuándo un problema se resuelve multiplicando.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 02. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

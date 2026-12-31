@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 08 · Tablas, gráficos y gran repaso</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 08 (P20270106_S08) · Sofía · Miércoles 24 de febrero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 08 · Tablas, gráficos y gran repaso" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Perímetro, área y volumen" data-escala="1.9" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"Perímetro de un cuadrado de lado 6 cm","o":["12 cm","24 cm","36 cm","18 cm"],"c":1},{"p":"Área de un rectángulo de 7 m por 5 m","o":["24 m²","12 m²","35 m²","30 m²"],"c":2},{"p":"Área de un triángulo de base 8 cm y altura 4 cm","o":["32 cm²","16 cm²","12 cm²","24 cm²"],"c":1},{"p":"Volumen de una caja de 5 cm, 2 cm y 3 cm","o":["10 cm³","30 cm³","25 cm³","60 cm³"],"c":1},{"p":"Para saber cuánta cinta rodea un cuadro, calculo su","o":["área","volumen","perímetro","altura"],"c":2},{"p":"12 + 18 + 25 =","o":["45","55","54","65"],"c":1},{"p":"70 − 45 =","o":["35","25","15","115"],"c":1},{"p":"La cuarta parte de 40 es","o":["4","8","10","20"],"c":2}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · mezcla de las 4 operaciones" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["25 + 17","42"],["50 − 23","27"],["6 · 8","48"],["45 : 5","9"],["30 + 45","75"],["80 − 35","45"],["7 · 9","63"],["36 : 4","9"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Leer un gráfico de barras" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="56,44"><div><div data-w="grafico"><script type="application/json">{"tipo":"barras","titulo":"Color favorito de un curso","cat":["Rosa","Negro","Azul","Verde"],"val":[12,8,6,4],"max":14,"paso":2}</script></div></div><div><p class="fragment">El título dice <strong>de qué trata</strong>.</p>
+<p class="fragment">La escala sube de <strong>2 en 2</strong>.</p>
+<p class="fragment">Rosa llega a 12 y Verde a 4.</p>
+<p class="fragment">Total: 12 + 8 + 6 + 4 = <strong>30</strong> estudiantes</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · mascotas en casa" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="columnas" data-anchos="54,46"><div><div data-w="grafico"><script type="application/json">{"tipo":"barras","titulo":"Mascotas de un curso","cat":["Perro","Gato","Pez","Ave"],"val":[15,10,5,5],"max":20,"paso":5}</script></div></div><div><div class="enun">a)&nbsp;¿Cuántos gatos hay?<br>b)&nbsp;¿Cuántos perros más que aves?<br>c)&nbsp;¿Cuántas mascotas en total?</div></div></div><p class="fragment">a)&nbsp;<strong>10</strong> gatos &nbsp;&nbsp; b)&nbsp;15 − 5 = <strong>10</strong> más &nbsp;&nbsp; c)&nbsp;15 + 10 + 5 + 5 = <strong>35</strong> mascotas</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="De la tabla al gráfico" data-escala="2.3" data-tiempo="5 min">
+<p>Votos por la canción favorita. Completa la tabla.</p><table class="data"><thead><tr><th>Canción</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Total</th></tr></thead><tbody><tr><td>Votos</td><td>14</td><td>9</td><td class="dest"><span class="fragment">11</span></td><td>6</td><td>40</td></tr></tbody></table><p class="fragment">Sumo lo que conozco: 14 + 9 + 6 = 29</p>
+<p class="fragment">Lo que falta para 40: 40 − 29 = <strong>11</strong></p>
+<p class="fragment">Si la escala va de 2 en 2, la barra de 11 queda <strong>entre 10 y 12</strong>.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Barras dobles: dos grupos a la vez" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="56,44"><div><div data-w="grafico"><script type="application/json">{"tipo":"barras","titulo":"Colación favorita","cat":["Fruta","Yogur","Pan","Galletas"],"val":[8,5,6,3],"val2":[6,7,4,5],"max":10,"paso":2,"valores":true,"leyenda":["7.º A","7.º B"]}</script></div></div><div><p class="fragment">La <strong>leyenda</strong> dice qué color es cada curso.</p>
+<p class="fragment">Fruta: 8 + 6 = <strong>14</strong> votos</p>
+<p class="fragment">En Pan, el 7.º A tiene 6 − 4 = <strong>2</strong> votos más.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · barras dobles" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="columnas" data-anchos="54,46"><div><div data-w="grafico"><script type="application/json">{"tipo":"barras","titulo":"Horas de ensayo","cat":["Lun","Mar","Mié","Jue"],"val":[2,3,4,1],"val2":[3,1,4,2],"max":5,"paso":1,"valores":true,"leyenda":["Danza","Canto"]}</script></div></div><div><div class="enun">a)&nbsp;¿Qué día se ensayó lo mismo de danza y de canto?<br>b)&nbsp;¿Cuántas horas de danza hubo en total? ¿Y de canto?</div></div></div><p class="fragment">a)&nbsp;El <strong>miércoles</strong>: 4 y 4. &nbsp;&nbsp; b)&nbsp;Danza: 2 + 3 + 4 + 1 = <strong>10</strong>. Canto: 3 + 1 + 4 + 2 = <strong>10</strong>.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Gráfico de líneas: cómo cambia algo" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="56,44"><div><div data-w="grafico"><script type="application/json">{"tipo":"lineas","titulo":"Seguidores de un grupo","cat":["Ene","Feb","Mar","Abr","May"],"val":[100,250,300,300,450],"max":500,"paso":100,"valores":true}</script></div></div><div><p class="fragment">Si la línea <strong>sube</strong>, aumenta.</p>
+<p class="fragment">De enero a febrero: 250 − 100 = <strong>150</strong> más.</p>
+<p class="fragment">Entre marzo y abril está <strong>plana</strong>: no cambió.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · temperatura" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="columnas" data-anchos="54,46"><div><div data-w="grafico"><script type="application/json">{"tipo":"lineas","titulo":"Temperatura del día (°C)","cat":["9 h","12 h","15 h","18 h"],"val":[12,20,26,18],"max":30,"paso":5,"valores":true}</script></div></div><div><div class="enun">a)&nbsp;¿A qué hora hubo más calor?<br>b)&nbsp;¿Cuánto subió entre las 9 y las 15?<br>c)&nbsp;¿Cuándo bajó?</div></div></div><p class="fragment">a)&nbsp;A las <strong>15 h</strong>: 26 °C. &nbsp;&nbsp; b)&nbsp;26 − 12 = <strong>14 °C</strong> &nbsp;&nbsp; c)&nbsp;Entre las <strong>15 y las 18 h</strong>.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Gráfico circular: partes de un total" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="56,44"><div><div data-w="grafico"><script type="application/json">{"tipo":"circular","cat":["Baile","Canto","Rap"],"val":[2,1,1],"rot":["1/2","1/4","1/4"],"alt":"Círculo: Baile la mitad, Canto un cuarto y Rap un cuarto"}</script></div></div><div><p>Son <strong>20</strong> integrantes de un club.</p><p class="fragment">Baile es la mitad: 20 : 2 = <strong>10</strong></p>
+<p class="fragment">Canto es un cuarto: 20 : 4 = <strong>5</strong></p>
+<p class="fragment">Rap: 20 − 10 − 5 = <strong>5</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Detective · ¿Dónde está el error?" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="42,58"><div class="bloque" data-titulo="Así lo resolvió alguien"><p>«En el gráfico la barra de Perro llega a la <strong>tercera línea</strong>. Hay 3 perros.»</p></div><div><p>La escala va de 5 en 5. ¿Qué faltó mirar?</p>
+<p class="fragment">Contó líneas y no leyó la <strong>escala</strong>.</p>
+<p class="fragment">Tercera línea: 3 · 5 = <strong>15</strong> perros</p>
+<p class="fragment">Siempre reviso título, ejes y escala antes de responder.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · repaso: operaciones y ecuación" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">a)&nbsp;235 + 187 &nbsp;&nbsp; b)&nbsp;28 · 6 &nbsp;&nbsp; c)&nbsp;92 : 4 &nbsp;&nbsp; d)&nbsp;x + 18 = 40</div>
+<p class="fragment">a)&nbsp;<strong>422</strong> &nbsp;&nbsp; b)&nbsp;<strong>168</strong></p>
+<p class="fragment">c)&nbsp;<strong>23</strong> &nbsp;&nbsp; d)&nbsp;x = 40 − 18 = <strong>22</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · gran final" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Un fan club de <strong>40</strong> personas arrienda un salón de <strong>10 m</strong> por <strong>8 m</strong>.<br>a)&nbsp;¿Cuál es el área del salón? &nbsp; b)&nbsp;¿Cuántos m² tiene cada persona?<br>c)&nbsp;<span class="fr"><i>3</i><i>4</i></span> del club baila. ¿Cuántas personas son?</div>
+<p class="fragment">a)&nbsp;10 · 8 = <strong>80 m²</strong></p>
+<p class="fragment">b)&nbsp;80 : 40 = <strong>2 m²</strong> por persona</p>
+<p class="fragment">c)&nbsp;40 : 4 = 10 y 3 · 10 = <strong>30 personas</strong></p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Un puesto vendió el viernes 25 pulseras, el sábado 40 y el domingo 35. ¿Cuántas faltaron para llegar a 120?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? 25, 40 y 35 pulseras; la meta es 120.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? Las que faltaron.</p>
+<p class="fragment"><strong>3.</strong> 25 + 40 + 35 = 100 y 120 − 100 = 20</p>
+<p class="fragment"><strong>4.</strong> Faltaron <strong>20 pulseras</strong>. ¿Tiene sentido? Sí: 100 está cerca de 120.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"3.º a 6.º básico","con":["leer una tabla de datos","leer un gráfico de barras","comparar datos de dos grupos"],"reglas":"incluye una tabla con 4 categorías y números naturales de hasta 2 cifras; haz 2 preguntas; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Rompecabezas del escenario" data-escala="2.3" data-tiempo="5 min">
+<div data-w="puzzle"><script type="application/json">{"v":1,"p":[["125 + 75","200"],["90 − 48","42"],["12 · 6","72"],["84 : 7","12"],["[1/4] de 60","15"],["1,5 + 2,5","4"],["x + 9 = 30","x = 21"],["Área 9 por 6","54"],["Cuadrado lado 8: perímetro","32"]]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"En un gráfico la escala va de 10 en 10 y la barra llega a la cuarta línea. ¿Qué valor es?","o":["4","14","40","400"],"c":2,"e":"4 · 10 = 40"},{"p":"Lunes 15 ventas, martes 22 y miércoles 13. ¿Cuántas en total?","o":["40","50","55","60"],"c":1,"e":"15 + 22 + 13 = 50"},{"p":"¿Qué gráfico muestra mejor cómo cambia la temperatura durante el día?","o":["Circular","De líneas","Una lista","Ninguno"],"c":1,"e":"Las líneas muestran cómo sube y baja algo en el tiempo."}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Leer tablas y gráficos mirando la escala.</li><li class="fragment">Comparar dos grupos.</li><li class="fragment">Usar las 4 operaciones en cualquier problema.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 08. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

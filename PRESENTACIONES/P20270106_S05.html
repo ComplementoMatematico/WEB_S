@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 05 · Decimales y elección de la operación</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 05 (P20270106_S05) · Sofía · Miércoles 3 de febrero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 05 · Decimales y elección de la operación" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Fracciones" data-escala="1.65" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"¿Qué fracción es 3 partes de 5 partes iguales?","o":["[5/3]","[3/5]","[3/8]","[2/5]"],"c":1},{"p":"¿Cuál es la mayor?","o":["[2/9]","[4/9]","[7/9]","[5/9]"],"c":2},{"p":"[1/4] = [?/8]","o":["1","2","4","5"],"c":1},{"p":"[3/7] + [2/7] =","o":["[5/14]","[5/7]","[6/7]","[1/7]"],"c":1},{"p":"[8/10] − [5/10] =","o":["[3/10]","[13/10]","[3/20]","[4/10]"],"c":0},{"p":"La mitad de 36 es","o":["13","16","18","72"],"c":2},{"p":"[3/4] de 12 =","o":["3","4","8","9"],"c":3},{"p":"96 : 8 =","o":["11","12","13","88"],"c":1}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · por 10, por 100 y mitades" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["7 · 10","70"],["34 · 10","340"],["5 · 100","500"],["120 : 10","12"],["600 : 100","6"],["la mitad de 50","25"],["25 · 2","50"],["25 · 4","100"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Décimas y centésimas" data-escala="2.3" data-tiempo="5 min">
+<div data-w="cien"><script type="application/json">[{"n":100,"m":"Este cuadrado es <strong>1 entero</strong>, dividido en 100 partes iguales."},{"n":10,"m":"Una columna es <strong>una décima</strong>:<br>[1/10] = 0,1"},{"n":1,"m":"Un cuadradito es <strong>una centésima</strong>:<br>[1/100] = 0,01"},{"n":30,"m":"3 décimas son 30 centésimas:<br><strong>0,3 = 0,30</strong>"},{"n":25,"m":"2 décimas y 5 centésimas:<br><strong>0,25</strong> = [25/100]"}]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · escribe el decimal" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Escribe como número decimal: &nbsp; a)&nbsp;<span class="fr"><i>7</i><i>10</i></span> &nbsp;&nbsp; b)&nbsp;<span class="fr"><i>43</i><i>100</i></span> &nbsp;&nbsp; c)&nbsp;2 enteros y 5 décimas</div>
+<p class="fragment">a)&nbsp;<strong>0,7</strong></p>
+<p class="fragment">b)&nbsp;<strong>0,43</strong> &nbsp;(4 décimas y 3 centésimas)</p>
+<p class="fragment">c)&nbsp;<strong>2,5</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Comparar decimales: 0,4 y 0,25" data-escala="2.3" data-tiempo="5 min">
+<div data-w="cien"><script type="application/json">[{"n":0,"m":"¿Cuál es mayor: <strong>0,4</strong> o <strong>0,25</strong>?"},{"n":40,"m":"0,4 son 4 columnas: <strong>40</strong> centésimas."},{"n":25,"m":"0,25 son <strong>25</strong> centésimas."},{"n":40,"m":"0,40 es mayor que 0,25.<br>Completo con <strong>0</strong> para comparar parejo."}]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · ordena" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Ordena de <strong>menor a mayor</strong> estos tiempos de baile, en minutos:<br>3,5 &nbsp;&nbsp; 3,25 &nbsp;&nbsp; 3,08</div>
+<p class="fragment">Igualo las cifras: 3,50 &nbsp; 3,25 &nbsp; 3,08</p>
+<p class="fragment"><strong>3,08 &lt; 3,25 &lt; 3,5</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Sumar decimales: 3,45 + 1,8" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="+" data-a="3,45" data-b="1,8"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Restar decimales: 4,2 − 1,75" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="-" data-a="4,2" data-b="1,75"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · coma bajo coma" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula: &nbsp; a)&nbsp;<strong>2,6 + 1,75</strong> &nbsp;&nbsp; b)&nbsp;<strong>6,3 − 2,48</strong></div>
+<p class="fragment">a)&nbsp;2,60 + 1,75 = <strong>4,35</strong></p>
+<p class="fragment">b)&nbsp;6,30 − 2,48 = <strong>3,82</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Decimal por natural: 2,4 · 3" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="x" data-a="2,4" data-b="3"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="¿Qué operación elijo?" data-escala="2.3" data-tiempo="5 min">
+<table class="data"><thead><tr><th>La historia dice…</th><th>Operación</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Juntar o agregar</td><td class="dest"><span class="fragment">Suma</span></td><td class="dest"><span class="fragment">120 fans y llegan 35</span></td></tr><tr><td>Quitar, comparar o «cuánto falta»</td><td class="dest"><span class="fragment">Resta</span></td><td class="dest"><span class="fragment">De 80 quedan por vender 15</span></td></tr><tr><td>Varios grupos iguales</td><td class="dest"><span class="fragment">Multiplicación</span></td><td class="dest"><span class="fragment">6 sobres de 8 photocards</span></td></tr><tr><td>Repartir en partes iguales</td><td class="dest"><span class="fragment">División</span></td><td class="dest"><span class="fragment">96 pulseras en 4 cajas</span></td></tr></tbody></table><p class="fragment">Primero entiendo la historia. <strong>Después</strong> elijo la operación.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · elige y resuelve" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">a)&nbsp;Una cinta de <strong>3,5</strong> m se corta y se usan <strong>1,2</strong> m. ¿Cuánto queda?<br>b)&nbsp;Cada lazo usa <strong>0,5</strong> m. ¿Cuánta cinta necesito para <strong>4</strong> lazos?</div>
+<p class="fragment">a)&nbsp;Quitar es restar: 3,5 − 1,2 = <strong>2,3 m</strong></p>
+<p class="fragment">b)&nbsp;Grupos iguales: 0,5 · 4 = <strong>2 m</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema de 2 pasos" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Una entrada cuesta <strong><span>$</span>8 500</strong>. Compras <strong>3</strong> y pagas con <strong><span>$</span>30 000</strong>. ¿Cuánto vuelto te dan?</div>
+<p class="fragment">8 500 · 3 = 25 500</p>
+<p class="fragment">30 000 − 25 500 = 4 500</p>
+<p class="fragment">Te dan <strong><span>$</span>4 500</strong> de vuelto.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Para un traje se usan 1,5 m de tela rosada y 0,75 m de tela negra. Compraste 3 m. ¿Cuánta tela sobra?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? Uso 1,5 m y 0,75 m; compré 3 m.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? Lo que sobra.</p>
+<p class="fragment"><strong>3.</strong> 1,5 + 0,75 = 2,25 y 3 − 2,25 = 0,75</p>
+<p class="fragment"><strong>4.</strong> Sobran <strong>0,75 m</strong>. ¿Tiene sentido? Sí: es menos de 1 metro.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"4.º a 6.º básico","con":["sumar decimales","restar decimales","elegir entre las 4 operaciones con números naturales","multiplicar un decimal por un número natural"],"reglas":"usa decimales de hasta 2 cifras después de la coma (metros, litros o minutos) o precios en pesos sin decimales; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Memorice musical" data-escala="2.3" data-tiempo="5 min">
+<div data-w="memo"><script type="application/json">[["0,5 + 0,5","1"],["1,5 + 1,5","3"],["0,3 + 0,4","0,7"],["2,5 − 0,5","2"],["0,2 · 4","0,8"],["1 − 0,4","0,6"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"¿Cuál es el mayor?","o":["0,6","0,45","0,09","0,50"],"c":0,"e":"0,60 es mayor que 0,50; 0,45 y 0,09"},{"p":"4,7 + 2,35 =","o":["6,42","7,05","6,05","7,5"],"c":1,"e":"4,70 + 2,35 = 7,05"},{"p":"5 bidones de 2,5 litros cada uno. ¿Qué operación hago?","o":["5 + 2,5","5 − 2,5","5 · 2,5","5 : 2,5"],"c":2,"e":"Son grupos iguales: 2,5 · 5 = 12,5"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Leer y comparar décimas y centésimas.</li><li class="fragment">Sumar y restar ordenando la coma.</li><li class="fragment">Elegir la operación según lo que cuenta la historia.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 05. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

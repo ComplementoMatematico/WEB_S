@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 01 · Adición y sustracción</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 01 (P20270106_S01) · Sofía · Miércoles 6 de enero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 01 · Adición y sustracción" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test de partida (no lleva nota)" data-escala="1.75" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"8 + 7 =","o":["14","15","16","Aún no lo sé"],"c":1},{"p":"¿Qué número tiene 3 centenas, 0 decenas y 5 unidades?","o":["35","350","305","Aún no lo sé"],"c":2},{"p":"64 − 20 =","o":["44","62","84","Aún no lo sé"],"c":0},{"p":"47 + 36 =","o":["73","83","713","Aún no lo sé"],"c":1},{"p":"52 − 18 =","o":["34","46","44","Aún no lo sé"],"c":0},{"p":"6 · 4 =","o":["10","20","24","Aún no lo sé"],"c":2},{"p":"20 : 4 =","o":["16","5","4","Aún no lo sé"],"c":1},{"p":"Una pizza se corta en 4 partes iguales y comes 1. ¿Qué fracción comiste?","o":["[1/4]","[4/1]","[1/3]","Aún no lo sé"],"c":0}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · amigos del 10 y del 100" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["7 + ? = 10","3"],["60 + ? = 100","40"],["8 + 7","15"],["9 + 6","15"],["30 + 50","80"],["45 + 10","55"],["70 − 20","50"],["13 − 5","8"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Cada cifra tiene su lugar" data-escala="2.3" data-tiempo="5 min">
+<p>Un concierto vendió <strong>248</strong> entradas. ¿Cuánto vale cada cifra?</p><table class="data"><thead><tr><th>Centenas</th><th>Decenas</th><th>Unidades</th></tr></thead><tbody><tr><td><b>2</b></td><td><b>4</b></td><td><b>8</b></td></tr><tr><td class="dest"><span class="fragment">200</span></td><td class="dest"><span class="fragment">40</span></td><td class="dest"><span class="fragment">8</span></td></tr></tbody></table><p class="fragment">248 = 200 + 40 + 8</p>
+<p class="fragment"><strong>10 unidades</strong> hacen 1 decena. <strong>10 decenas</strong> hacen 1 centena. A eso le diremos <strong>canjear</strong>.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · descomponer" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Descompón <strong>365</strong> y <strong>407</strong> en centenas, decenas y unidades.</div>
+<p class="fragment">365 = 300 + 60 + 5</p>
+<p class="fragment">407 = 400 + 0 + 7</p>
+<p class="fragment">El <strong>0</strong> guarda el lugar de las decenas: 407 no es 47.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Sumar mentalmente dando saltos" data-escala="2.3" data-tiempo="5 min">
+<p>48 + 35: parto en 48, salto las decenas y después las unidades.</p><div data-w="recta" data-ini="48" data-saltos="+30,+5"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · saltos en tu cabeza" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula sin escribir en columna:<br><strong>56 + 28</strong> &nbsp; y &nbsp; <strong>75 − 32</strong></div>
+<p class="fragment">56 + 20 = 76 y 76 + 8 = <strong>84</strong></p>
+<p class="fragment">75 − 30 = 45 y 45 − 2 = <strong>43</strong></p>
+<p class="fragment">¿Lo hiciste de otra forma? Cuéntame tu camino.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Sumar en columna: 248 + 375" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="+" data-a="248" data-b="375"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · suma en columna" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>167 + 254</strong> en columna. Anota lo que llevas.</div>
+<p class="fragment">Unidades: 7 + 4 = 11. Escribo 1 y llevo 1.</p>
+<p class="fragment">Decenas: 6 + 5 + 1 = 12. Escribo 2 y llevo 1.</p>
+<p class="fragment">Centenas: 1 + 2 + 1 = 4. Resultado: <strong>421</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Restar en columna: 402 − 158" data-escala="2.3" data-tiempo="5 min">
+<div data-w="columna" data-op="-" data-a="402" data-b="158"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · resta con canje" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Calcula <strong>503 − 126</strong> y comprueba con una suma.</div>
+<p class="fragment">Canjeo 1 centena: quedan 4 centenas, 9 decenas y 13 unidades.</p>
+<p class="fragment">13 − 6 = 7; 9 − 2 = 7; 4 − 1 = 3. Resultado: <strong>377</strong></p>
+<p class="fragment">Compruebo: 377 + 126 = 503&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Detective · ¿Dónde está el error?" data-escala="2.3" data-tiempo="5 min">
+<div class="columnas" data-anchos="42,58"><div class="bloque" data-titulo="Así lo resolvió alguien"><p style="font-size:1.5em;text-align:center">52 − 18 = 46</p></div><div><p>Mira las unidades. ¿Qué hizo mal?</p>
+<p class="fragment">Calculó 8 − 2 porque «no podía» hacer 2 − 8.</p>
+<p class="fragment">Lo correcto es <strong>canjear</strong>: 52 son 4 decenas y 12 unidades.</p>
+<p class="fragment">12 − 8 = 4 y 4 − 1 = 3. Entonces 52 − 18 = <strong>34</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Al concierto fueron <strong>325</strong> personas en la tarde y <strong>248</strong> en la noche.<br>a)&nbsp;¿Cuántas fueron en total?<br>b)&nbsp;¿Cuántas más fueron en la tarde?</div>
+<p class="fragment">a)&nbsp;Juntar es sumar: 325 + 248 = <strong>573</strong> personas</p>
+<p class="fragment">b)&nbsp;Comparar es restar: 325 − 248 = <strong>77</strong> personas más</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema de 2 pasos" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Tienes <strong>850</strong> puntos en el club de fans. Canjeas <strong>375</strong> por un póster y después ganas <strong>120</strong>. ¿Cuántos puntos te quedan?</div>
+<p class="fragment">Paso 1: 850 − 375 = 475</p>
+<p class="fragment">Paso 2: 475 + 120 = 595</p>
+<p class="fragment">Respuesta: quedan <strong>595 puntos</strong>.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>En un ensayo hay 126 fans. Llegan 58 más y después se van 40. ¿Cuántos fans quedan?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? 126 fans, llegan 58, se van 40.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? Los fans que quedan.</p>
+<p class="fragment"><strong>3.</strong> 126 + 58 = 184 y 184 − 40 = 144</p>
+<p class="fragment"><strong>4.</strong> Quedan <strong>144 fans</strong>. ¿Tiene sentido? Sí: es un poco más que 126.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"3.º y 4.º básico","con":["sumar","restar","sumar y después restar","comparar dos cantidades"],"reglas":"usa solo números naturales de hasta 3 cifras; ningún resultado puede ser menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Memorice musical" data-escala="2.3" data-tiempo="5 min">
+<div data-w="memo"><script type="application/json">[["9 + 8","17"],["25 + 25","50"],["60 − 15","45"],["100 − 30","70"],["48 + 12","60"],["90 − 9","81"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"39 + 24 =","o":["53","63","513","65"],"c":1,"e":"9 + 4 = 13: escribo 3 y llevo 1."},{"p":"300 − 145 =","o":["245","165","155","255"],"c":2,"e":"155 + 145 = 300"},{"p":"Ema tiene 84 photocards y regala 27. ¿Qué operación resuelve el problema?","o":["84 + 27","84 − 27","27 · 84","84 : 27"],"c":1,"e":"Regalar es quitar: 84 − 27 = 57"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Sumar y restar mentalmente dando saltos.</li><li class="fragment">Sumar y restar en columna canjeando.</li><li class="fragment">Elegir entre sumar y restar en un problema.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 01. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>

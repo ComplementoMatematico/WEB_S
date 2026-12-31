@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clase 06 · Patrones, tablas y ecuaciones</title>
+<link rel="stylesheet" href="motor/presentacion.css">
+<link rel="stylesheet" href="mi_estilo.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     CLASE 06 (P20270106_S06) · Sofía · Miércoles 10 de febrero de 2027 · 18:00–20:00
+     Estructura: 10 min inicio · 15 test · 60 desarrollo · 25 problema con IA · 10 cierre
+     Portada, objetivo y agenda se llenan solos desde ../plan.js.
+     Animaciones y juegos: kpop.js (ahí se explica cómo usar cada data-w).
+     ═══════════════════════════════════════════════════════════════════ -->
+<main class="presentacion" data-subtitulo="Clase 06 · Patrones, tablas y ecuaciones" data-indice="Estructura de la sesión|Test|Desarrollo|Creamos un problema con IA|Cierre">
+
+  <section class="slide portada" data-escala="1.15"></section>
+  <section class="slide agenda"></section>
+  <section class="slide objetivo"></section>
+
+  <section class="slide indice" data-actual="Test"></section>
+  <section class="slide denso" data-titulo="Test · Decimales y operaciones" data-escala="1.85" data-tiempo="15 min">
+<div data-w="test"><script type="application/json">{"modo":"test","q":[{"p":"[9/10] como decimal es","o":["9,1","0,9","0,09","9,0"],"c":1},{"p":"¿Cuál es el menor?","o":["0,7","0,35","0,5","0,4"],"c":1},{"p":"1,5 + 2,3 =","o":["3,8","3,53","38","4,2"],"c":0},{"p":"5,4 − 1,2 =","o":["4,2","4,6","6,6","3,2"],"c":0},{"p":"0,3 · 2 =","o":["0,5","0,06","0,6","6"],"c":2},{"p":"Repartir 60 globos en 5 mesas es","o":["60 + 5","60 − 5","60 · 5","60 : 5"],"c":3},{"p":"15 · 6 =","o":["80","90","65","21"],"c":1},{"p":"? + 7 = 12. El número que falta es","o":["19","4","5","6"],"c":2}]}</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Desarrollo"></section>
+  <section class="slide denso" data-titulo="Cálculo mental · el número que falta" data-escala="2.3" data-tiempo="5 min">
+<div data-w="flash"><script type="application/json">[["? + 6 = 10","4"],["9 + ? = 15","6"],["3 · ? = 18","6"],["? · 5 = 20","4"],["12 − ? = 7","5"],["20 : ? = 4","5"],["? + 15 = 20","5"],["8 · ? = 24","3"]]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Descubrir la regla de un patrón" data-escala="2.3" data-tiempo="5 min">
+<p>Cuadrados de palitos. ¿Cuántos palitos se agregan cada vez?</p><div data-w="patron" data-tipo="palitos" data-n="5"></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · sigue el patrón" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Escribe los dos números que siguen y la regla:<br>a)&nbsp;5, 9, 13, 17, … &nbsp;&nbsp; b)&nbsp;50, 44, 38, 32, …</div>
+<p class="fragment">a)&nbsp;Regla: sumar 4. Siguen <strong>21 y 25</strong>.</p>
+<p class="fragment">b)&nbsp;Regla: restar 6. Siguen <strong>26 y 20</strong>.</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Tablas: del patrón a la regla" data-escala="2.3" data-tiempo="5 min">
+<p>Cada fila del escenario tiene 4 luces.</p><table class="data"><thead><tr><th>Filas</th><th>1</th><th>2</th><th>3</th><th>4</th><th>10</th></tr></thead><tbody><tr><td>Luces</td><td>4</td><td>8</td><td class="dest"><span class="fragment">12</span></td><td class="dest"><span class="fragment">16</span></td><td class="dest"><span class="fragment">40</span></td></tr></tbody></table><p class="fragment">Hacia el lado: aumenta de <strong>4 en 4</strong>.</p>
+<p class="fragment">Hacia abajo: luces = <strong>4 · filas</strong>. Con esta regla llego a 10 sin pasar por todos.</p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · completa la tabla" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun"><table class="data"><thead><tr><th>Sobres</th><th>1</th><th>2</th><th>5</th><th>8</th></tr></thead><tbody><tr><td>Photocards</td><td>6</td><td>12</td><td>&nbsp;?</td><td>&nbsp;?</td></tr></tbody></table>¿Cuál es la regla?</div>
+<p class="fragment">Regla: photocards = 6 · sobres</p>
+<p class="fragment">5 · 6 = <strong>30</strong> &nbsp; y &nbsp; 8 · 6 = <strong>48</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Proporcionalidad: si una crece, la otra crece igual" data-escala="2.3" data-tiempo="5 min">
+<p>3 pulseras cuestan <span>$</span>1 200. ¿Cuánto cuestan 5?</p><table class="data"><thead><tr><th>Pulseras</th><th>3</th><th>1</th><th>5</th></tr></thead><tbody><tr><td>Precio</td><td><span>$</span>1 200</td><td class="dest"><span class="fragment"><span>$</span>400</span></td><td class="dest"><span class="fragment"><span>$</span>2 000</span></td></tr></tbody></table><p class="fragment">Primero busco el valor de <strong>una</strong>: 1 200 : 3 = 400</p>
+<p class="fragment">Después multiplico: 400 · 5 = <strong>2 000</strong></p>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · proporcionalidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun"><strong>4</strong> ensayos duran <strong>12</strong> horas en total, todos iguales. ¿Cuántas horas duran <strong>7</strong> ensayos?</div>
+<p class="fragment">Un ensayo: 12 : 4 = 3 horas</p>
+<p class="fragment">Siete ensayos: 3 · 7 = <strong>21 horas</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ecuaciones: la balanza en equilibrio" data-escala="2.3" data-tiempo="5 min">
+<div data-w="balanza"><script type="application/json">[{"i":["x",7],"d":[15],"m":"<strong>x + 7 = 15</strong>. Busco el valor de la caja morada."},{"i":["x"],"d":[15],"t":1,"m":"Si saco 7 solo de un lado, la balanza <strong>se inclina</strong>."},{"i":["x"],"d":[8],"m":"Saco 7 de los <strong>dos lados</strong>: 15 − 7 = 8. Entonces <strong>x = 8</strong>."},{"i":[8,7],"d":[15],"m":"Compruebo: 8 + 7 = 15 ✓"}]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · suma y resta" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Resuelve y comprueba: &nbsp; a)&nbsp;<strong>x + 9 = 23</strong> &nbsp;&nbsp; b)&nbsp;<strong>x − 6 = 14</strong></div>
+<p class="fragment">a)&nbsp;x = 23 − 9 = <strong>14</strong>. Compruebo: 14 + 9 = 23&nbsp;✓</p>
+<p class="fragment">b)&nbsp;x = 14 + 6 = <strong>20</strong>. Compruebo: 20 − 6 = 14&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ecuaciones con multiplicación" data-escala="2.3" data-tiempo="5 min">
+<div data-w="balanza"><script type="application/json">[{"i":["x","x","x"],"d":[12],"m":"<strong>3 · x = 12</strong>. Hay tres cajas iguales."},{"i":["x","x","x"],"d":[4,4,4],"m":"Reparto 12 en 3 partes iguales: 12 : 3 = 4"},{"i":["x"],"d":[4],"m":"Cada caja vale 4: <strong>x = 4</strong>. Compruebo: 3 · 4 = 12 ✓"}]</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · multiplicación y dos pasos" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">a)&nbsp;<strong>5 · x = 35</strong> &nbsp;&nbsp; b)&nbsp;<strong>2 · x + 3 = 11</strong></div>
+<p class="fragment">a)&nbsp;x = 35 : 5 = <strong>7</strong>. Compruebo: 5 · 7 = 35&nbsp;✓</p>
+<p class="fragment">b)&nbsp;Primero saco 3: 11 − 3 = 8. Entonces 2 · x = 8</p>
+<p class="fragment">x = 8 : 2 = <strong>4</strong>. Compruebo: 2 · 4 + 3 = 11&nbsp;✓</p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="⏱ Reto · problema" data-escala="2.3" data-tiempo="5 min">
+<div data-w="reto" data-seg="120"><div><div class="enun">Compraste <strong>3</strong> pósters iguales y un llavero de <strong><span>$</span>1 000</strong>. Pagaste <strong><span>$</span>7 000</strong>. ¿Cuánto cuesta cada póster?</div>
+<p class="fragment">Ecuación: 3 · x + 1 000 = 7 000</p>
+<p class="fragment">7 000 − 1 000 = 6 000</p>
+<p class="fragment">6 000 : 3 = 2 000. Cada póster cuesta <strong><span>$</span>2 000</strong>.</p></div></div>
+  </section>
+
+  <section class="slide indice" data-actual="Creamos un problema con IA"></section>
+  <section class="slide denso" data-titulo="Así se crea un problema" data-escala="2.3" data-tiempo="5 min">
+<div class="bloque" data-titulo="Problema modelo"><p>Cinco entradas iguales y un póster de <span>$</span>3 000 costaron <span>$</span>28 000. ¿Cuánto cuesta cada entrada?</p></div>
+<p class="fragment"><strong>1.</strong> ¿Qué sé? 5 entradas iguales, póster <span>$</span>3 000, total <span>$</span>28 000.</p>
+<p class="fragment"><strong>2.</strong> ¿Qué me preguntan? El valor de una entrada: x.</p>
+<p class="fragment"><strong>3.</strong> 28 000 − 3 000 = 25 000 y 25 000 : 5 = 5 000</p>
+<p class="fragment"><strong>4.</strong> Cada entrada cuesta <strong><span>$</span>5 000</strong>. ¿Tiene sentido? 5 · 5 000 + 3 000 = 28 000&nbsp;✓</p>
+  </section>
+
+  <section class="slide denso" data-titulo="Tu turno de crear · Pídele una idea a la IA" data-escala="2.3" data-tiempo="7 min">
+<div data-w="ia"><script type="application/json">{"nivel":"4.º a 6.º básico","con":["un patrón que crece de a una cantidad fija","una tabla de proporcionalidad directa","una ecuación de la forma x + a = b","una ecuación de la forma a · x = b"],"reglas":"usa solo números naturales; la solución y todos los pasos deben ser números naturales; en ningún paso puede aparecer un número menor que 0."}</script></div><p style="margin:.5em 0 0"><small>El profe usa la IA en su pantalla. No escribas tu nombre completo, tu colegio ni otros datos personales.</small></p>
+  </section>
+
+  <section class="slide denso" data-titulo="Resuelve tu problema" data-escala="2.3" data-tiempo="8 min">
+<div data-w="reto" data-seg="300"><div><div class="enun">Copia el problema en tu cuaderno y resuélvelo con estos pasos:</div><ol><li><strong>¿Qué sé?</strong> Subraya los datos.</li><li><strong>¿Qué me preguntan?</strong> Escríbelo con tus palabras.</li><li><strong>¿Qué operación me sirve?</strong> Haz un dibujo si te ayuda.</li><li><strong>Calculo</strong> y escribo la respuesta completa.</li></ol><p class="fragment">Ahora le mostramos tu solución a la IA. ¿Está de acuerdo contigo? <strong>La IA también se equivoca.</strong></p></div></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Control de calidad" data-escala="2.3" data-tiempo="5 min">
+<div data-w="check"><script type="application/json">["El problema se entiende y tiene una pregunta clara.","Están todos los datos que necesito.","Revisé los cálculos con la operación contraria.","Ningún resultado es menor que 0.","Mi respuesta dice la unidad (fans, pesos, cm…)."]</script></div>
+  </section>
+
+  <section class="slide indice" data-actual="Cierre"></section>
+  <section class="slide denso" data-titulo="Rompecabezas del escenario" data-escala="2.3" data-tiempo="5 min">
+<div data-w="puzzle"><script type="application/json">{"v":0,"p":[["x + 5 = 12","x = 7"],["x + 8 = 20","x = 12"],["x − 4 = 6","x = 10"],["x − 9 = 9","x = 18"],["2 · x = 18","x = 9"],["4 · x = 20","x = 5"],["6 · x = 48","x = 8"],["x : 3 = 5","x = 15"],["2 · x + 1 = 9","x = 4"]]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Ticket de salida" data-escala="2.3" data-tiempo="5 min">
+<div data-w="test"><script type="application/json">{"modo":"ticket","q":[{"p":"¿Qué número sigue? 7, 10, 13, 16, …","o":["17","18","19","20"],"c":2,"e":"La regla es sumar 3: 16 + 3 = 19"},{"p":"2 cafés cuestan $3 000. ¿Cuánto cuestan 5?","o":["$6 000","$7 500","$15 000","$8 000"],"c":1,"e":"Uno cuesta 3 000 : 2 = 1 500 y 1 500 · 5 = 7 500"},{"p":"x + 14 = 30. Entonces x =","o":["44","26","16","14"],"c":2,"e":"30 − 14 = 16"}]}</script></div>
+  </section>
+
+  <section class="slide denso" data-titulo="Hoy aprendí a…" data-escala="2.3">
+<ul><li class="fragment">Encontrar la regla de un patrón.</li><li class="fragment">Completar tablas y buscar el valor de uno.</li><li class="fragment">Resolver ecuaciones y comprobar la respuesta.</li></ul>
+<p class="fragment"><strong>Para la semana:</strong> Listado 06. Parte por el nivel <strong>Ensayo</strong>, sigue con <strong>Show</strong> y, si te animas, llega al <strong>Encore</strong>.</p>
+  </section>
+
+  <section class="slide final"><p class="calligra">¡Gran show, Sofía!</p></section>
+</main>
+
+<script src="../plan.js"></script>
+<script src="config_presentaciones.js"></script>
+<script src="motor/contexto.js"></script>
+<script src="motor/presentacion.js"></script>
+<script src="kpop.js"></script>
+</body>
+</html>
