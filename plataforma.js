@@ -548,7 +548,7 @@
       (r.dudas || []).forEach(d => {
         const loc = porId[d.id];
         const datos = { id: d.id, ts: d.ts, fecha: d.fecha, asunto: d.asunto, clase: d.clase, mensaje: d.mensaje, nArchivos: d.nArchivos, estado: d.estado, respuesta: d.respuesta || "" };
-        if (loc) Object.assign(loc, datos); else h.push(datos);   // dudas enviadas desde otro dispositivo
+        if (loc) Object.assign(loc, datos);   // privacidad: la página es pública, así que solo se muestran las dudas enviadas desde este dispositivo
       });
       h.sort((a, b) => (b.ts || 0) - (a.ts || 0));
       guardarHist(h); contar();

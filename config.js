@@ -1,7 +1,7 @@
 /* Conexión de la sección "Dudas" con Google (Apps Script). Generado por la Planificación General. */
 window.CONFIG_WEB = {
   "alumno": "SOFIA_V",
-  "token": "",
-  "appsScriptUrl": "",
+  "token": "GiGtxx5r7CQCzgddmj3w",
+  "appsScriptUrl": "https://script.google.com/macros/s/AKfycbxbQJjOTOHWXg8KC8VNA1toNMRUCIlgB7FhWgMHo4psRHmSfBhmXag5q1W0ieAwTuijeA/exec",
   "correoProfesor": "complemento.matematico.cm@gmail.com"
 };
